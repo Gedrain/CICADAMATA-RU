@@ -1,4 +1,4 @@
-![CICADAMATA"](.github/cover.svg)
+![CICADAMATA — чёрная бабочка между крыльями цикады и дорожками платы](.github/cover.webp)
 
 <a name="cicadamata-на-русском"></a>**Русская локализация** · Фанатский перевод команды NOTFOUNDVPN
 
